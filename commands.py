@@ -64,6 +64,7 @@ COMMANDS = {
     "закрити": exit_program,
     "допомога": help,
     "друк": do_print,
+    "print": do_print,
 }
 
 def dispatch(todos, user_action):
